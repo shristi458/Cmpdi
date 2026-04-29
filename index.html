@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CMPDI Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="logo.png" class="logo">
+        <h2>Central Mine Planning & Design Institute Limited</h2>
+    </div>
+    <button class="logout" onclick="logout()">Sign Out</button>
+</header>
+
+<nav>
+    <a href="#">HOME</a>
+
+    <div class="dropdown">
+        <a href="#">FORM ▼</a>
+        <div class="dropdown-content">
+            <a onclick="showForm('apprentice')">IARF-APPRENTICE</a>
+            <a onclick="showForm('employee')">IARF-EMPLOYEES</a>
+            <a onclick="showForm('vendor')">IARF-VENDORS</a>
+            <a onclick="showForm('varf')">VARF-EMPLOYEES</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+<div id="apprentice" class="form-section">
+<h3>IARF Apprentice</h3>
+<div class="grid">
+<input class="alpha" placeholder="Name">
+<input class="alpha" placeholder="Designation">
+<input class="alpha" placeholder="Department">
+<input class="alpha" placeholder="Area">
+<input class="number" placeholder="Serial No">
+<input class="mobile" placeholder="Mobile No">
+<input class="email" placeholder="Email ID">
+</div>
+<textarea class="reason" placeholder="Reason"></textarea>
+</div>
+
+<div id="employee" class="form-section">
+<h3>IARF Employees</h3>
+<div class="grid">
+<input class="alpha" placeholder="Name">
+<input class="alpha" placeholder="Designation">
+<input class="alpha" placeholder="Department">
+<input class="alpha" placeholder="Area">
+<input class="number" placeholder="Serial No">
+<input class="mobile" placeholder="Mobile No">
+<input class="email" placeholder="Email ID">
+</div>
+<textarea class="reason" placeholder="Reason"></textarea>
+</div>
+
+<div id="vendor" class="form-section">
+<h3>IARF Vendors</h3>
+<div class="grid">
+<input class="alpha" placeholder="Name">
+<input class="alpha" placeholder="Vendor Organization">
+<input class="alpha" placeholder="Designation">
+<input class="number" placeholder="MAC ID">
+<input class="mobile" placeholder="Mobile No">
+<input class="email" placeholder="Email ID">
+</div>
+<textarea class="reason" placeholder="Reason"></textarea>
+</div>
+
+<div id="varf" class="form-section">
+<h3>VARF Employees</h3>
+<div class="grid">
+<input class="alpha" placeholder="Name">
+<input class="alpha" placeholder="Department">
+<input class="alpha" placeholder="Designation">
+<input class="number" placeholder="MAC ID">
+<input class="mobile" placeholder="Mobile No">
+<input class="email" placeholder="Email ID">
+</div>
+<textarea class="reason" placeholder="Reason"></textarea>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
